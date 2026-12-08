@@ -11,23 +11,22 @@
 	font-family: "Noto Serif Gujarati", sans-serif;
 	font-size: 24px;
 	line-height: 100%;
-	width: 100%;
+	width: 83.33%;
 	display: flex;
 	gap: 24px;
-	justify-content: center;
-	align-items: center;
+	justify-content: space-evenly;
+	align-items: right;
 }
 
 .nav-menu a {
-	color: #ffffff;
+	color: #FBF8F4;
 	text-decoration: none;
 }
 
 footer {
 	background-color: #351E10; /* DEEP BROWN */
-	color: #ffffff;
+	color: #FBF8F4;
 	padding: 64px 0px;
-	border-top: #351E10 2px solid;
 }
 
 .footer-left {
@@ -37,17 +36,28 @@ footer {
 	height: 100%;
 }
 
-.footer-right {
+.footer-center {
 	display: flex;
 	flex-direction: column;
 	justify-content: space-between;
 	height: 100%;
+}
+
+.footer-right {
+	display: flex;
+	flex-direction: column;
+	justify-content: right;
+	height: 20%;
 	align-items: bottom;
 }
 
 
 .font-bold {
 	font-weight: 700;
+}
+
+.font-regular {
+	font-weight: 400;
 }
 
 .page-wrapper {
@@ -64,24 +74,27 @@ footer {
 
 body {
 	font-family: "Noto Serif Gujarati", sans-serif;
-	color: #000000;
-	background-color: #FBF8F4;
+	color: #351E10;
+	background-color: #FBF8F4; /* EVENT BACKGROND */
 }
 
 h1 {
 	font-family: "Bona Nova SC", serif;
-	color: #ffffff; /* WHITE */
+	color: #FBF8F4; /* EVENT BEIGE */
 	font-size: 64px;
 	line-height: 64px;
 	letter-spacing: 0px;
+	margin-top: 0px;
+	margin-bottom: 0px;
 }
 
 .h1 {
 	font-family: "Bona Nova SC", serif;
-	color: #873A47; /* WHITE */
+	color: #FBF8F4; /* EVENT BEIGE */
 	font-size: 64px;
 	line-height: 1;
 	letter-spacing: 0px;
+	margin-top: 0px;
 }
 
 h2 {
@@ -90,20 +103,42 @@ h2 {
 	line-height: 120%;
 	font-weight: 700;
 	letter-spacing: 0px;
-	color: #873A47;
+	color: #351E10;
 	margin-bottom: 0.5em;
-	margin-top: 0.75em;
+	margin-top: 0em;
 }
 
 .h2 {
 	font-family: "Bona Nova SC", serif;
 	font-size: 48px;
 	line-height: 120%;
-	font-weight: 700;
+	font-weight: 400;
 	letter-spacing: 0px;
-	color: #873A47;
+	color: #351E10;
 	margin-bottom: 0.5em;
-	margin-top: 0.75em;
+	margin-top: 0em;
+}
+
+.h2-a {
+	font-family: "Bona Nova SC", serif;
+	font-size: 32px;
+	line-height: 120%;
+	font-weight: 400;
+	letter-spacing: 42%;
+	color: #FBF8F4;
+	margin-bottom: 0.5em;
+	margin-top: 0em;
+}
+
+.h2-a-db {
+	font-family: "Bona Nova SC", serif;
+	font-size: 32px;
+	line-height: 120%;
+	font-weight: 400;
+	letter-spacing: 0%;
+	color: #351E10;
+	margin-bottom: 0.5em;
+	margin-top: 0em;
 }
 
 h3 {
@@ -112,42 +147,126 @@ h3 {
 	line-height: 120%;
 	font-weight: 700;
 	letter-spacing: 0px;
-	color: #000000;
+	color: #351E10;
 	margin-bottom: 0.25em;
 	margin-top: 0.5em;
 }
 
-.h3 {
+.h3-reg {
 	font-family: "Noto Serif Gujarati", sans-serif;
 	font-size: 24px;
 	line-height: 120%;
-	font-weight: 700;
+	font-weight: 400;
 	letter-spacing: 0px;
-	color: #000000;
+	color: #351E10;
 	margin-bottom: 0.25em;
 	margin-top: 0.5em;
 }
 
-p {
-	font-size: 20px;
-	line-height: 140%;
+.h3-lg {
+	font-family: "Noto Serif Gujarati", sans-serif;
+	font-size: 28px;
+	line-height: 120%;
 	font-weight: 400;
+	letter-spacing: 0px;
+	color: #FBF8F4;
+	margin-bottom: 0.25em;
+	margin-top: 0.5em;
+	text-align: center;
+}
+
+.h3-lg-db {
+	font-family: "Noto Serif Gujarati", sans-serif;
+	font-size: 28px;
+	line-height: 120%;
+	font-weight: 400;
+	letter-spacing: 0px;
+	color: #351E10;
+	margin-bottom: 0.25em;
+	margin-top: 0.5em;
+	text-align: left;
+}
+
+.h3-md {
+	font-family: "Noto Serif Gujarati", sans-serif;
+	font-size: 24px;
+	line-height: 120%;
+	font-weight: 400;
+	letter-spacing: 0px;
+	color: #FBF8F4;
+	margin-bottom: 0.25em;
+	margin-top: 0.5em;
+	text-align: center;
+}
+
+.h3-32 {
+	font-family: "Noto Serif Gujarati", sans-serif;
+	font-size: 32px;
+	line-height: 120%;
+	font-weight: 700;
+	letter-spacing: 0px;
+	color: #351E10;
+	margin-bottom: 0.25em;
+	margin-top: 0.5em;
+	text-align: left;
+}
+
+.h3-32-reg {
+	font-family: "Noto Serif Gujarati", sans-serif;
+	font-size: 32px;
+	line-height: 120%;
+	font-weight: 400;
+	letter-spacing: 0px;
+	color: #351E10;
+	margin-bottom: 0.25em;
+	margin-top: 0.5em;
+	text-align: left;
+}
+
+.h3-40 {
+	font-family: "Noto Serif Gujarati", sans-serif;
+	font-size: 40px;
+	line-height: 120%;
+	font-weight: 600;
+	letter-spacing: 0px;
+	color: #351E10;
+	margin-bottom: 0.25em;
+	margin-top: 0.5em;
+	text-align: left;
+}
+
+p {
+	font-family: "Noto Serif Gujarati", sans-serif;
+	font-size: 20px;
+	line-height: 120%;
+	font-weight: 400;
+	letter-spacing: 0px;
+	color: #351E10;
 	margin-bottom: 0.75em;
 	margin-top: 0em;
 }
 
-.paragraph-lg { /* leftover code*/
-	font-size: 40px;
-	line-height: 120%;
-	font-weight: 700;
-	letter-spacing: -1px;
-	color: #873A47;
+.paragraph-center {
+	font-size: 64px;
+	font-weight: 400;
+	text-align: left;
+	margin-bottom: 0em;
+	margin-top: 0em;
+}
+.hyperlink {
+	color: #3DD4DE;
+}
+
+li {
+	font-size: 24px;
+	font-weight: 400;
+	font-family: "Noto Serif Gujarati", sans-serif;
 }
 
 /* BUTTON & LINK STYLES */
 
 .button {
-	padding: 10px 18px 10px 18px;
+	padding: 16px 16px 16px 16px;
 	font-family: "Noto Serif Gujarati", sans-serif;
 	color: #ffffff;
 	text-decoration: none;
@@ -155,6 +274,10 @@ p {
 	letter-spacing: 2px;
 	display: inline-block;
 	border: none;
+	max-width: 372px;
+	text-align: center;
+	margin-top: 1.5em;
+	border-radius: 8px;
 }
 
 .button-orange {
@@ -188,6 +311,9 @@ p {
 .u-text-center {
 	text-align: center;
 }
+.u-text-right {
+	text-align: right;
+}
 
 .u-text-white {
 	color: #ffffff;
@@ -218,19 +344,27 @@ p {
 }
 
 .u-pt-sm {
-	padding-top: 16px;
+	padding-top: 48px;
+}
+
+.u-pt-xs {
+	padding-top: 24px;
 }
 
 .u-pb-lg {
 	padding-bottom: 80px;
 }
 
-.u-pt-md {
-	padding-top: 64px;
+.u-pb-md {
+	padding-bottom: 64px;
 }
 
 .u-pb-sm {
-	padding-bottom: 16px;
+	padding-bottom: 48px;
+}
+
+.u-pb-xs {
+	padding-top: 24px;
 }
 
 .u-overflow-hidden {
@@ -241,11 +375,20 @@ p {
 	display: block;
 } /* u-d-block GETS RID OF GAP BETWEEN SECTIONS */
 
+.u-p-0 {
+	padding: 0px;
+}
+
 
 /* BACKGROUNDS */
 
 .background-beige {
 	background-color: #D2B48C;
+	color: #000000;
+}
+
+.background-light-beige {
+	background-color: #F1E7D9;
 	color: #000000;
 }
 
@@ -257,10 +400,6 @@ p {
 .background-event-bg {
 	background-color: #FBF8F4;
 	color: #000000;
-}
-
-.background-off-white {
-	background-color: #FBF8F4;
 }
 
 .background-light-blue {
@@ -278,9 +417,61 @@ p {
 	color: #ffffff;
 }
 
+.background-white{
+	background-color: #ffffff;
+	color: #000000;
+}
+
 /* ---- SINGLE STYLES ---- */
 
+.card-text {
+	text-align: left;
+	margin-top: 1.5rem; /* equal to 24px */
+	padding: 0 0 0.5rem 0;
+}
+.card-text-none {
+	text-align: left;
+	border-top: none;
+	border-bottom: none;
+	margin-top: 1.5rem; /* equal to 24px */
+	padding: 0 0 0.5rem 0;
+}
 
+.card-wrap {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.logo {
+	width: 100%;
+}
+
+.deer-1 {
+	position: absolute;
+	top: 30%;
+	right: 13%;
+	width: 25%;
+}
+
+.flag {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	height: 100%;
+}
+
+.icon-image {
+	width: 100px;
+	height: 64px;
+}
+
+.card-purchase-loc {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	height: 100%;
+}
 
 /* ------------------- */
 /* ----- MOBILE ------ */
