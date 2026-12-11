@@ -25,7 +25,7 @@ section {
 
 .split-col {
 	width: 100%;
-	padding: 30px 0vw 30px 0vw;
+	padding: 48px 0vw 48px 0vw;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
@@ -60,6 +60,10 @@ section {
 }
 
 .row-justify-between {
+	justify-content: space-between;
+}
+
+.row-justify-even {
 	justify-content: space-evenly;
 }
 
@@ -101,7 +105,7 @@ section {
 .col-lg-4 {
 	flex: 0 0 33.33%;
 	max-width: 33.33%;
-	gap: space-between;
+	
 }
 
 .col-lg-5 {
@@ -209,6 +213,14 @@ section {
 		flex: 0 0 100%;
 		max-width: 100%;
 
+	}
+
+	.split {
+		display: none
+	}
+
+	.split-col {
+		display: none
 	}
  
 }
