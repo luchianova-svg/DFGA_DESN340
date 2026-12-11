@@ -601,6 +601,14 @@ a {
 		transition: transform 300ms ease;
 	}
 
+	.nav-menu li {
+		margin-left: 6vw;
+	}
+
+	.nav-menu .nav-active {
+		border-bottom: none;
+	}
+
 	.nav .col-lg-10 {
 		flex: 0 0 0;
 		max-width: 0;
