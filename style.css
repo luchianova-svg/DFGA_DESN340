@@ -292,7 +292,12 @@ a {
 }
 
 .button-orange:hover {
-	background-color: #FF6600; /* LIGHT ORANGE */
+	background-color: #F7c09a; /* LIGHT ORANGE */
+	transition: ease 200ms;
+}
+
+.button-orange:active {
+	background-color: #9CE6E9; /* WATER BLUE */
 	transition: ease 200ms;
 }
 
@@ -303,8 +308,13 @@ a {
 }
 
 .button-orange-mem:hover {
-	background-color: #FF6600; /* LIGHT ORANGE */
+	background-color: #F7c09a; /* LIGHT ORANGE */
 	margin-left: 24px;
+	transition: ease 200ms;
+}
+
+.button-orange-mem:active {
+	background-color: #9CE6E9; /* WATER BLUE */
 	transition: ease 200ms;
 }
 
