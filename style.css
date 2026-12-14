@@ -545,6 +545,7 @@ a {
 	flex-direction: column;
 	justify-content: center;
 	height: 100%;
+	padding: 0px 16px 0px 16px;
 }
 
 .icon-image {
@@ -716,5 +717,10 @@ a {
 	.footer-copyright {
 	display: none;
 	}
+
+.flag {
+	margin-top: 24px;
+	padding: 24px 16px 24px 16px;
+}
 
 }
